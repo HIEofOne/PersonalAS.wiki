@@ -2,7 +2,7 @@ Milestone 1 will add an OpenID Connect client for Django Admin Sign-In to create
 
 Testing of Milestone 1 will be to enable an Admin to add Google Sign In as the first registered OpenID provider using the Django Admin interface. 
 
-Milestone 1 code must execute without breaking the FreedomBox environment of Milestone 0. Integration with Plinth or any other FreedomBox components is at the option of the developer.  
+Milestone 1 code must execute without breaking the FreedomBox environment as saved at the end of Milestone 0. Integration with Plinth or any other FreedomBox components is at the option of the developer. Milestone 1 code will be pulled into this repository and clear installation instructions onto the MyAS droplet must be provided.
 
 Subsequent milestones will add Dynamic OP registration (e.g. with MITREid Connect), Let’s Encrypt SSL certificates, and UMA AS functionality including HTML forms for resource registration and dynamic client registration. Testing of subsequent milestones will be against related open source OAuth and UMA projects.
 
