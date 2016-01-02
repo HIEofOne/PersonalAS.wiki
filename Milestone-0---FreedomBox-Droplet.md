@@ -40,21 +40,15 @@
 
 1. Milestone 0 is complete!
 
-## Milestones
-* Milestone 0 - Install FreedomBox as a $5/mo Digital Ocean droplet
-* Milestone 1 - Create the foundation HIE of One app as a separate Django project on the same droplet
 
-
+***
 ## Tools
-
-Milestone 0
 * nano http://mintaka.sdsu.edu/reu/nano.html for editing the sources.list file
 * https://www.digitalocean.com/community/tutorials/how-to-add-delete-and-grant-sudo-privileges-to-users-on-a-debian-vps
 * https://wiki.debian.org/FreedomBox/Manual/Firewall
 * https://wiki.debian.org/FreedomBox/Manual
 * https://wiki.debian.org/FreedomBox/Manual/Developer
 
-Milestone 1
 
 
 
