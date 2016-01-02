@@ -1,4 +1,3 @@
-## **Milestone 0 to install FreedomBox as a $5/mo Digital Ocean droplet**
 1. DO does not do debian unstable. Need to upgrade from 8.2 via https://wiki.debian.org/DebianTesting
  * Digital Ocean MyAS 512 MB Memory / 20 GB Disk / NYC2 162.243.48.241 root password: <ask agropper>
  * adduser fbx / Password:
@@ -42,7 +41,7 @@
 
 
 ***
-## Tools
+**Tools**
 * nano http://mintaka.sdsu.edu/reu/nano.html for editing the sources.list file
 * https://www.digitalocean.com/community/tutorials/how-to-add-delete-and-grant-sudo-privileges-to-users-on-a-debian-vps
 * https://wiki.debian.org/FreedomBox/Manual/Firewall
