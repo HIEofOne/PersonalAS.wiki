@@ -37,7 +37,23 @@
  * sudo shutdown now
  * Use the DO Control Panel to create a Snapshot
 
-1. Milestone 0 is complete!
+1. Get a Personal Domain
+ * Get a domain: https://ap.www.namecheap.com/  myas.xyz cost $1.18 
+ * Make an A-Record to 162.243.179.89 and a CNAME for host www to myas.xyz
+
+1. Install Let’s Encrypt
+ * sudo apt-get update
+ * sudo apt-get install letsencrypt python-letsencrypt-apache
+ * Login as root from the Digital Ocean console
+ * Stop apache2: sudo service apache2 stop
+ * /etc/letsencrypt$ ls now shows: accounts  csr  keys  renewal
+ * letsencrypt --apache
+  * “No host names found…” Accept default
+  * myas.xyz, www.myas.xyz
+  * Accept Easy
+ * Test with: https://www.ssllabs.com/ssltest/analyze.html?d=myas.xyz
+
+1. Make a Digital Ocean Snapshot
 
 
 ***
