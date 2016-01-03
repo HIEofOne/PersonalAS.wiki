@@ -63,6 +63,8 @@
 * https://wiki.debian.org/FreedomBox/Manual/Firewall
 * https://wiki.debian.org/FreedomBox/Manual
 * https://wiki.debian.org/FreedomBox/Manual/Developer
+* https://letsencrypt.readthedocs.org/en/latest/intro.html
+
 
 
 
