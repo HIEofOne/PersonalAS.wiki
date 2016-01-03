@@ -4,5 +4,8 @@ HIE of One is a new open source reference implementation of a personal Authoriza
 
 
 Milestone:
-* 0: [FreedomBox Droplet](https://github.com/HIEofOne/PersonalAS/wiki/Milestone-0:--Install-FreedomBox-as-a-$5-mo-Digital-Ocean-droplet)
+* 0: [FreedomBox Droplet](https://github.com/HIEofOne/PersonalAS/wiki/Milestone-0:--Install-FreedomBox-as-a-$5-mo-Digital-Ocean-droplet) [DONE]
 * 1: [OpenID Connect Client](https://github.com/HIEofOne/PersonalAS/wiki/Milestone-1:-OpenID-Connect-Client)
+* 2: UMA Resource and Client Registration (fixed scope)
+* 3: UMA Resource Registration Form (editable scope) - NOSH on FHIR
+* 4: SMART on FHIR
