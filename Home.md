@@ -8,4 +8,5 @@ Milestone:
 * 1: [OpenID Connect Client](https://github.com/HIEofOne/PersonalAS/wiki/Milestone-1:-OpenID-Connect-Client)
 * 2: UMA Resource and Client Registration (fixed scope)
 * 3: UMA Resource Registration Form (editable scope) - NOSH on FHIR
+* 4: OpenID Connect OP Dynamic
 * 4: SMART on FHIR
