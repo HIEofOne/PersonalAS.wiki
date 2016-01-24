@@ -2,7 +2,7 @@ Milestone 1 will add an OpenID Connect client for Django Sign-In to create the i
 
 Testing of Milestone 1 will be to enable a FreedomBox Admin to add Google Sign In as the first registered OpenID Connect provider using the Django Admin interface. Milestone 1 code must execute without breaking the FreedomBox environment as saved at the end of Milestone 0.
 
-## Integration Suggestion by the lead FreedomBox Maintainer on Jan 20:
+### Integration suggestion by the lead FreedomBox maintainer on Jan 20:
 
 On 01/17/2016 02:21 AM, Adrian Gropper wrote:
 > Hello All,
@@ -94,7 +94,7 @@ people could relate to.  On top of this, having OAuth2/OpenID Connect as
 way for users to maintain a single account on FreedomBox for services
 provided elsewhere would be nice.
 
-## Architecture Thoughts
+### Architecture Thoughts
 
 https://github.com/rohe/pyoidc might be the right place to start since it's likely to make subsequent UMA enhancements easiest. 
 
@@ -105,7 +105,8 @@ A full-featured authentication app like [django-allauth](http://www.intenct.nl/p
 Subsequent milestones will add Dynamic OP registration against servers based on MITREid Connect and UMA AS functionality including HTML forms for resource registration and dynamic client registration. Testing of subsequent milestones will be against [NOSH](https://noshemr.wordpress.com/) which uses MITREid Connect as well as other open source OAuth and UMA projects.
 
 ***
-**Tools**
+### Tools
+
 * https://github.com/rohe/pyoidc
 * The Plinth instructions are [here](https://wiki.debian.org/FreedomBox/Manual/Developer)
 * http://www.intenct.nl/projects/django-allauth/
