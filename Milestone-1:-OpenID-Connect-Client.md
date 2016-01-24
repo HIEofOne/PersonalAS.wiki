@@ -66,7 +66,7 @@ itself as plinth/models.py.
 >
 >
 > (In case you’re wondering, I’m working on a project called HIE of One
-> https://github.com/HIEofOne/PersonalAS/wikiwhere I need single-sign-on
+> https://github.com/HIEofOne/PersonalAS/wiki where I need single-sign-on
 > to FreedomBox first and will add the OAuth2 / UMA authorization server
 > after that. I think eventually many FreedomBox users might appreciate an
 > app that adds single-sign-on in order to have persistent accounts on the
